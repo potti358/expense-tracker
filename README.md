@@ -1,11 +1,13 @@
-# Expense Tracker Application
+# 🚀 Expense Tracker API (Spring Boot)
 
-A Spring Boot based RESTful backend application for managing daily expenses.
+## 📌 Overview
+This is a backend REST API application built using Java and Spring Boot to manage daily expenses.
+
+It allows users to perform CRUD operations and demonstrates real-world backend architecture using layered design.
 
 ---
 
-## 🚀 Technologies Used
-
+## 🛠 Tech Stack
 - Java
 - Spring Boot
 - Spring Data JPA
@@ -15,46 +17,57 @@ A Spring Boot based RESTful backend application for managing daily expenses.
 
 ---
 
-## 📌 Features
-
+## ✨ Features
 - Add new expense
-- Update expense details
-- Delete expense
 - View all expenses
-- RESTful API design
-- Exception handling
-- Layered architecture (Controller, Service, Repository)
+- Layered architecture (Controller-Service-Repository)
 
 ---
 
-## 🏗️ Project Architecture
+## 📡 API Endpoints
 
-Controller Layer → Handles HTTP Requests  
-Service Layer → Business Logic  
-Repository Layer → Database Operations  
+| Method | Endpoint | Description |
+|--------|---------|------------|
+| POST   | /expenses        | Create expense |
+| GET    | /expenses        | Get all expenses |
+| GET    | /expenses/{id}   | Get expense by ID |
 
----
-
-## 🔗 Sample API Endpoints
-
-- POST /expenses
-- GET /expenses
-- PUT /expenses/{id}
-- DELETE /expenses/{id}
 
 ---
 
-## 🛠️ How to Run
+## 📷 Screenshots
 
-1. Clone the repository
-2. Configure MySQL database
-3. Update application.properties
-4. Run the Spring Boot application
-5. Test APIs using Postman
+### Create Expense
+![Create](screenshots/create.png)
+
+### Get Expenses
+![Get](screenshots/get.png)
+
+---
+
+## 📬 Postman Collection
+Download and import:
+👉 postman/expense-tracker.json
+
+---
+
+## ⚙️ How to Run
+
+1. Clone the repo  
+2. Configure MySQL in `application.properties`  
+3. Run the Spring Boot application  
+4. Use Postman to test APIs  
+
+---
+
+## 📂 Project Structure
+
+- Controller → Handles HTTP requests  
+- Service → Business logic  
+- Repository → Database operations  
 
 ---
 
 ## 👨‍💻 Author
-
 B. Umesh  
 Java Backend Developer
